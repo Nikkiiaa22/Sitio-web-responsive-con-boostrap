@@ -1,0 +1,15 @@
+p{
+    font-size: 1rem;
+    font-weight: bold;
+}
+.row .p-3 {
+    font-size: 0.7rem !important;
+    background-color: rgb(221, 223, 222) !important;
+}
+.d-grid.gap-2{
+    gap: 0 !important;
+    text-decoration: underline;
+}
+#texto-carrusel {
+  transition: opacity 0.5s ease;
+}
